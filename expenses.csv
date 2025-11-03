@@ -1,0 +1,6 @@
+Paid_By,Amount,Participants
+Anbu ,2000,Anbu; Panbu;Vembu;Sembu
+Panbu ,1000,Anbu; Panbu;Vembu;Sembu
+Vembu,100,Panbu;Sembu
+Anbu ,600,Anbu; Panbu;Vembu
+Sembu,800,Anbu;Vembu;Panbu
